@@ -1,0 +1,39 @@
+.forms {
+    width: 100%;
+    display: flex;
+    align-items: center;   
+    justify-content: center;
+}
+  
+  .preview-form-container,
+  .question-form-container {
+    padding: 20px;
+    background-color: white;
+    width: 80%;
+    max-width:1200px;  /* keeps it from being too wide */
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* optional nice shadow */
+  }
+  
+  .form-control {
+    background: rgb(224, 223, 223);
+  }
+
+
+  .btn-primary {
+    background:#17743e;
+    border:none;
+  }
+ 
+  .btn-primary:hover {
+    background:#239f57;
+  }
+  
+  .spin {
+    animation: spin 1s linear infinite;
+  }
+  
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }

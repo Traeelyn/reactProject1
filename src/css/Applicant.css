@@ -1,0 +1,201 @@
+
+.applicant-card {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    border-radius: 0.75rem; 
+    transition: transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+  }
+  
+.applicant-card:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+.applicant-container {
+    margin-bottom: 30px;
+}
+
+  /* Popup Modal Styles */
+.popup-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+    backdrop-filter: blur(1px);
+  }
+  
+  .popup-content {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    max-width: 600px;
+    max-height: 80vh;
+    width: 90%;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    overflow-y: auto;
+    animation: popupSlideIn 0.3s ease-out;
+  }
+  
+  .popup-content h5 {
+    margin-bottom: 1.5rem;
+    color: #2c3e50;
+    font-weight: 600;
+    font-size: 1.25rem;
+  }
+  
+  .popup-content .btn-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #6c757d;
+    transition: color 0.2s ease;
+  }
+  
+  .popup-content .btn-close:hover {
+    color: #dc3545;
+  }
+  
+  .answers-list {
+    max-height: 50vh;
+    overflow-y: auto;
+    padding-right: 10px;
+  }
+  
+  .answers-list::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .answers-list::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+  }
+  
+  .answers-list::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+  }
+  
+  .answers-list::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+  }
+  
+  .answers-list .mb-3 {
+    padding: 1rem;
+    background: #f6f6f6;
+    border-radius: 8px;
+    border-left: 4px solid #1c7d31;
+  }
+  
+  .answers-list .mb-3:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .answers-list p {
+    margin-bottom: 0.5rem;
+  }
+  
+  .answers-list p:last-child {
+    margin-bottom: 0;
+  }
+  
+  .answers-list strong {
+    color: #495057;
+    font-weight: 600;
+  }
+  
+  /* Animation for popup entrance */
+  @keyframes popupSlideIn {
+    from {
+      opacity: 0;
+      transform: translateY(-30px) scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+  
+  /* Action buttons styling */
+  .applicant-action-buttons {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e9ecef;
+  }
+  
+  .applicant-action-buttons button {
+    flex: 1;
+    padding: 0.5rem 1rem;
+    border: 1px solid #227f4a;
+    background: transparent;
+    color: #227f4a;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .applicant-action-buttons button:hover {
+    background: #227f4a;
+    color: white;
+    transform: translateY(-1px);
+  }
+  
+  .applicant-action-buttons button:active {
+    transform: translateY(0);
+  }
+  
+  /* Responsive design */
+  @media (max-width: 768px) {
+    .popup-content {
+      width: 95%;
+      padding: 1.5rem;
+      margin: 1rem;
+    }
+    
+    .applicant-action-buttons {
+      flex-direction: column;
+    }
+    
+    .applicant-action-buttons button {
+      margin-bottom: 0.5rem;
+    }
+  }
+  
+  /* Empty state for answers */
+  .answers-list:empty::after {
+    content: "No answers found for this applicant.";
+    display: block;
+    text-align: center;
+    color: #6c757d;
+    font-style: italic;
+    padding: 2rem;
+  }
+  
+  /* Question and answer styling */
+  .answers-list p strong {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #2c3e50;
+    font-size: 0.95rem;
+  }
+  
+  .answers-list p:not(:has(strong)) {
+    color: #495057;
+    line-height: 1.5;
+    margin-left: 0.5rem;
+    font-size: 0.9rem;
+  }

@@ -1,0 +1,364 @@
+/* Main Container */
+.takeinterview-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 50px;
+  max-width: 800px;
+  width: 90%;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e9ecef;
+}
+
+/* Typography */
+.InterviewQuestions {
+  margin-bottom: 35px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #2c3e50;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Question Section */
+.question-section {
+  margin-bottom: 30px;
+}
+
+.question-section .card {
+  border: none;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+}
+
+.question-section p {
+  font-size: 16px;
+  color: #495057;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.question-section .card p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #2c3e50;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* Recording Section */
+.recording-section {
+  text-align: center;
+  margin: 30px 0;
+  padding: 20px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+
+/* Button Styles */
+.takeInterviewBtn {
+  width: auto;
+  min-width: 200px;
+  background: linear-gradient(135deg, #072F26 0%, #0a3d32 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 18px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.takeInterviewBtn:hover {
+  background: linear-gradient(135deg, #11715c 0%, #0d5d4a 100%);
+  box-shadow: 0 8px 25px rgba(7, 47, 38, 0.3);
+}
+
+.takeInterviewBtn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 15px rgba(7, 47, 38, 0.3);
+}
+
+.takeInterviewBtn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(17, 113, 92, 0.4);
+}
+
+.takeInterviewBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Recording state styling */
+.takeInterviewBtn.recording {
+  background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+  box-shadow: 0 6px 20px rgba(220, 53, 69, 0.3);
+}
+
+.takeInterviewBtn.recording:hover {
+  background: linear-gradient(135deg, #e74c3c 0%, #dc3545 100%);
+}
+
+/* Icon styles */
+.btn-icon {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.takeInterviewBtn:hover .btn-icon {
+  transform: scale(1.1);
+}
+
+/* Hide/show icons based on state */
+.takeInterviewBtn .mic-icon {
+  display: block;
+}
+
+.takeInterviewBtn .stop-icon {
+  display: none;
+}
+
+.takeInterviewBtn.recording .mic-icon {
+  display: none;
+}
+
+.takeInterviewBtn.recording .stop-icon {
+  display: block;
+}
+
+/* Recording Status */
+.text-danger {
+  font-weight: 600;
+  animation: fadeInOut 1.5s infinite;
+}
+
+@keyframes fadeInOut {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+/* Transcription Box */
+.border.rounded.bg-light {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border: 1px solid #dee2e6;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.border.rounded.bg-light strong {
+  color: #072F26;
+  font-size: 16px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.border.rounded.bg-light p {
+  margin: 0;
+  padding-top: 10px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #495057;
+}
+
+/* Progress Bar Styles */
+.progress-container {
+  margin-bottom: 2rem;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.progress-circle {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.progress-circle.completed {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+.progress-circle.current {
+  background: linear-gradient(135deg, #072F26 0%, #0a3d32 100%);
+  animation: pulse 2s infinite;
+  box-shadow: 0 4px 12px rgba(7, 47, 38, 0.3);
+}
+
+.progress-circle.pending {
+  background: linear-gradient(135deg, #6c757d 0%, #8a9199 100%);
+}
+
+@keyframes pulse {
+  0% { 
+    transform: scale(1);
+    box-shadow: 0 4px 12px rgba(7, 47, 38, 0.3);
+  }
+  50% { 
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(7, 47, 38, 0.4);
+  }
+  100% { 
+    transform: scale(1);
+    box-shadow: 0 4px 12px rgba(7, 47, 38, 0.3);
+  }
+}
+
+.progress-line {
+  height: 4px;
+  border-radius: 2px;
+  margin-top: 22px;
+  flex-grow: 1;
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
+  transition: all 0.3s ease;
+  background-color: #dee2e6;
+}
+
+.progress-complete-label {
+  margin-top: 0.5rem;
+  font-size: 12px;
+  text-align: center;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+
+
+/* Button Success */
+.btn-success {
+  border-radius: 50px;
+  padding: 10px 15px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Default Button */
+.btn {
+  border-radius: 50px;
+  padding: 10px 15px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+
+/* Before success: grey */
+.btn-before-success {
+  background: linear-gradient(135deg, #6c757d 0%, #8a9199 100%);
+  color: white;
+}
+
+.btn-before-success:hover {
+  background: linear-gradient(135deg, #5a6268 0%, #70777f 100%);
+}
+
+/* After success: green */
+.btn-after-success {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: white;
+}
+
+.btn-after-success:hover {
+  background: linear-gradient(135deg, #218838 0%, #1ca786 100%);
+}
+
+
+.thankiew {
+  width: 100%;
+  text-align: center;
+}
+
+
+/* Loading Spinner */
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+  border-width: 0.3em;
+}
+
+/* Intro Section */
+.mt-3 p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #495057;
+  margin-bottom: 12px;
+}
+
+.mt-3 p strong {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .takeinterview-container {
+    padding: 30px 20px;
+    width: 95%;
+  }
+  
+  .takeInterviewBtn {
+    width: 100%;
+    min-width: auto;
+  }
+  
+  .progress-circle {
+    width: 35px;
+    height: 35px;
+    font-size: 12px;
+  }
+  
+  .InterviewQuestions {
+    font-size: 24px;
+  }
+}

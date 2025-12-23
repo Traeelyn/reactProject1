@@ -1,0 +1,23 @@
+#root {
+  width: 100%;
+  min-height: 100vh; /* Ensure root takes full viewport height */
+}
+
+.app-container {
+  background-color: #efdacf;
+  padding-top: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; 
+}
+
+/* Make main content area grow to fill available space */
+main {
+  flex: 1;
+}
+
+Footer {
+  background-color: #072F26;
+  color: white;
+  padding: 40px;
+}

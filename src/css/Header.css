@@ -1,0 +1,51 @@
+
+
+.header nav {
+  width: 100%;
+  display: flex;
+  justify-content: center; 
+  border-bottom: none;
+  padding: 0;
+}
+
+
+.header .navbar-nav {
+  flex-direction: row;  
+  justify-content: center;         
+  width: auto;                     
+  margin: 0 auto;                 
+}
+
+
+.header ul {
+  list-style: none;
+  display: flex;
+  padding: 20px 40px; 
+  margin: 0; 
+  background-color: #072F26;
+  justify-content: center;
+  border-radius: 40px;
+  gap: 60px;
+  border: none;
+  outline: none;
+  box-shadow: none
+}
+
+/* Keep your existing link styles */
+.header li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px; /* Add padding to links for better clickable area */
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.header li a:hover {
+  text-decoration: none; /* Remove underline on hover */
+  background-color: rgba(255, 255, 255, 0.1); /* Add subtle background on hover instead */
+}
+
+.header li a.active {
+  background-color: rgba(255, 255, 255, 0.2);
+}
